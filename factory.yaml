@@ -1,0 +1,18 @@
+# Настройки для локальной software factory, см. README
+image: docker.io/library/node:24
+setup: npm ci
+check:
+  - npm run build
+  - npm run lint
+  - npm test
+allowed: [src/]
+protected:
+  - tests/
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - tsconfig.build.json
+  - eslint.config.js
+  - vitest.config.ts
+max_attempts: 3
+timeout_minutes: 30
