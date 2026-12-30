@@ -3,7 +3,18 @@
 Консольная утилита на TypeScript, которая проверяет JSON-файлы с карточками событий для игры:
 обязательные поля, повторяющиеся `id`, ссылки на несуществующие карточки, недостижимые карточки и циклы без выхода.
 
-**Статус:** пока проверяется только структура файла. Остальные правила в работе.
+## Установка и запуск
+
+Нужен Node 24. Скачайте архив `card-validator-….tgz` со страницы
+[Releases](https://github.com/bopoh1990-pixel/card-validator/releases) и установите его:
+
+```bash
+npm install --global ./card-validator-0.1.0.tgz
+card-validator cards.json          # отчёт текстом
+card-validator --json cards.json   # отчёт в JSON
+```
+
+Из исходников:
 
 ```bash
 npm ci && npm run build
@@ -51,3 +62,11 @@ npm run lint     # типы, ESLint, форматирование
 npm test
 npm run format   # исправить форматирование
 ```
+
+## Релиз
+
+1. Поднять `version` в `package.json` через pull request: `npm version 0.2.0 --no-git-tag-version`.
+2. После слияния поставить тег на `main`: `git switch main && git pull && git tag v0.2.0 && git push origin v0.2.0`.
+
+GitHub Actions повторит проверки, соберёт архив и создаст релиз. Если тег не совпадает с версией или стоит
+не на `main`, релиза не будет.
