@@ -10,7 +10,7 @@ export const missingNext: Rule = (cards) => {
         issues.push({
           severity: "error",
           code: "missing-next",
-          message: `выбор ${index + 1}: нет карточки "${choice.next}"`,
+          message: `карточка "${card.id}": выбор ${index + 1}: нет карточки "${choice.next}"`,
           cardId: card.id,
           choice: index,
         });
