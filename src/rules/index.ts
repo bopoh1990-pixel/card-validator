@@ -2,6 +2,7 @@ import type { Rule } from "../types.js";
 import { duplicateId } from "./duplicate-id.js";
 import { emptyChoice } from "./empty-choice.js";
 import { missingNext } from "./missing-next.js";
+import { noExit } from "./no-exit.js";
 import { unknownResource } from "./unknown-resource.js";
 import { unreachableCard } from "./unreachable-card.js";
 
@@ -12,4 +13,5 @@ export const rules: readonly Rule[] = [
   unknownResource,
   emptyChoice,
   unreachableCard,
+  noExit,
 ];
