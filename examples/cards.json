@@ -1,0 +1,16 @@
+[
+  {
+    "id": "event_01",
+    "text": "Описание события",
+    "start": true,
+    "choices": [
+      { "text": "Первый вариант", "effects": { "money": 20, "trust": -5 }, "next": "event_02" },
+      { "text": "Второй вариант", "effects": { "trust": 2 } }
+    ]
+  },
+  {
+    "id": "event_02",
+    "text": "Продолжение события",
+    "choices": [{ "text": "Закончить", "effects": { "money": -5 } }]
+  }
+]
